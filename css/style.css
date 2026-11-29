@@ -689,16 +689,27 @@ section {
 }
 
 .video-wrap {
+  position: relative;
+  aspect-ratio: 16 / 9;
   border: 1px solid var(--border-hover);
   background: #000;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
   overflow: hidden;
 }
 
-.video-wrap video {
+.video-wrap video,
+.video-wrap iframe {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+}
+
+.video-wrap video {
+  object-fit: cover;
+}
+
+.video-wrap iframe {
+  border: 0;
 }
 
 @media (max-width: 768px) {
