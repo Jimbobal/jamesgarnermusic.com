@@ -719,6 +719,42 @@ section {
   }
 }
 
+/* --- Collage & thumbs --- */
+.framed-image {
+  border: 1px solid var(--border-hover);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+  background: #000;
+}
+
+.collage-figure {
+  margin: 0;
+}
+
+.thumb-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.thumb-row a {
+  display: block;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+}
+
+.thumb-row img {
+  display: block;
+  height: auto;
+  filter: grayscale(10%) contrast(1.02);
+  transition: filter var(--transition), transform var(--transition);
+}
+
+.thumb-row img:hover {
+  filter: grayscale(0%) contrast(1);
+  transform: scale(1.02);
+}
+
 /* --- Archive release (music page) --- */
 .archive-grid {
   display: grid;
