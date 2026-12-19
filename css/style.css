@@ -155,7 +155,7 @@ section {
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 2.5rem;
+  gap: 1.75rem;
   align-items: center;
 }
 
@@ -659,6 +659,58 @@ section {
   }
 }
 
+/* Anchor offset for fixed nav */
+#news {
+  scroll-margin-top: 5rem;
+}
+
+/* --- News / latest updates --- */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.news-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 2.5rem 2rem;
+  transition: all var(--transition);
+}
+
+.news-item:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-2px);
+}
+
+.news-tag {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.news-item h3 {
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.news-item h3 em {
+  font-style: italic;
+  color: var(--accent);
+}
+
+.news-item p {
+  font-size: 0.95rem;
+}
+
+.news-item p em {
+  font-style: italic;
+}
+
 /* --- Home live strip --- */
 .live-strip {
   display: grid;
@@ -873,7 +925,8 @@ section {
 
 .social-links {
   display: flex;
-  gap: 1.25rem;
+  flex-wrap: wrap;
+  gap: 1rem;
   margin-top: 2rem;
 }
 
@@ -913,8 +966,10 @@ section {
 
 .footer-links {
   display: flex;
-  gap: 2rem;
+  gap: 1.5rem 2rem;
   list-style: none;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
 .footer-links a {
@@ -1031,6 +1086,10 @@ section {
     flex-direction: column;
     gap: 1.5rem;
     text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
   }
 
   .card-grid {
