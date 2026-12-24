@@ -372,6 +372,16 @@ section {
   color: var(--accent-hover);
 }
 
+.btn-social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.15rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
 /* --- Cards --- */
 .card-grid {
   display: grid;
@@ -660,7 +670,9 @@ section {
 }
 
 /* Anchor offset for fixed nav */
-#news {
+#news,
+#flannel-and-parkers,
+#harri-duo {
   scroll-margin-top: 5rem;
 }
 
@@ -803,7 +815,7 @@ section {
 /* --- Bands grid (home page) --- */
 .bands-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 2rem;
   margin-top: 1rem;
 }
@@ -842,6 +854,9 @@ section {
 }
 
 .band-link-card .band-link-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   font-size: 0.8rem;
   font-weight: 500;
   text-transform: uppercase;
