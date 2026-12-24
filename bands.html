@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bands — James Garner Music</title>
-  <meta name="description" content="James Garner plays bass with The Cover Loverz, THWP and The Out of Handers. Find out more about each band.">
+  <meta name="description" content="James Garner plays with The Cover Loverz, THWP, The Out of Handers, Flannel and Parkers, and a pub duo with Harri.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
   <style>
@@ -172,6 +172,82 @@
       margin-top: 0.5rem;
     }
 
+    /* Flannel and Parkers graphic */
+    .visual-flannel {
+      background: linear-gradient(135deg, #10141f 0%, #1a2740 30%, #10141f 60%, #0a0d14 100%);
+    }
+
+    .visual-flannel .graphic-element {
+      font-size: 8rem;
+      opacity: 0.13;
+      position: absolute;
+    }
+
+    .visual-flannel .graphic-element:nth-child(1) { top: 12%; left: 14%; transform: rotate(-10deg); }
+    .visual-flannel .graphic-element:nth-child(2) { bottom: 12%; right: 12%; transform: rotate(12deg); font-size: 5.5rem; }
+    .visual-flannel .graphic-element:nth-child(3) { top: 46%; left: 58%; transform: rotate(-18deg); font-size: 4rem; opacity: 0.07; }
+
+    .visual-flannel .visual-text {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 0 1.5rem;
+    }
+
+    .visual-flannel .visual-text h3 {
+      font-family: var(--font-heading);
+      font-size: 2.3rem;
+      font-style: italic;
+      color: #8eb4e8;
+      letter-spacing: 0.02em;
+    }
+
+    .visual-flannel .visual-text p {
+      color: #6a8fbe;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      margin-top: 0.5rem;
+    }
+
+    /* Pub duo graphic */
+    .visual-duo {
+      background: linear-gradient(135deg, #1a1610 0%, #2c2416 30%, #1a1610 60%, #120f0a 100%);
+    }
+
+    .visual-duo .graphic-element {
+      font-size: 8rem;
+      opacity: 0.13;
+      position: absolute;
+    }
+
+    .visual-duo .graphic-element:nth-child(1) { top: 14%; right: 14%; transform: rotate(10deg); }
+    .visual-duo .graphic-element:nth-child(2) { bottom: 12%; left: 12%; transform: rotate(-12deg); font-size: 5.5rem; }
+    .visual-duo .graphic-element:nth-child(3) { top: 42%; left: 22%; transform: rotate(-16deg); font-size: 4rem; opacity: 0.07; }
+
+    .visual-duo .visual-text {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 0 1.5rem;
+    }
+
+    .visual-duo .visual-text h3 {
+      font-family: var(--font-heading);
+      font-size: 2.3rem;
+      font-style: italic;
+      color: #e0c48a;
+      letter-spacing: 0.02em;
+    }
+
+    .visual-duo .visual-text p {
+      color: #b89a62;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      margin-top: 0.5rem;
+    }
+
     .band-details {
       padding: 3.5rem;
       display: flex;
@@ -274,7 +350,10 @@
       }
 
       .visual-loverz .visual-text h3,
-      .visual-handers .visual-text h3 {
+      .visual-handers .visual-text h3,
+      .visual-thwp .visual-text h3,
+      .visual-flannel .visual-text h3,
+      .visual-duo .visual-text h3 {
         font-size: 1.8rem;
       }
     }
@@ -308,7 +387,7 @@
     <div class="container">
       <span class="section-label">Bands</span>
       <h1>The Bands I Play With</h1>
-      <p>From weddings to wild nights out — bass duties across three brilliant bands.</p>
+      <p>From weddings and jazz nights to 90s covers and pub gigs.</p>
     </div>
   </header>
 
@@ -443,6 +522,91 @@
 
           <div class="band-actions">
             <a href="https://www.theoutofhanders.com/" target="_blank" rel="noopener" class="btn btn-primary">Visit Website</a>
+            <a href="contact.html" class="btn btn-outline">Get In Touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flannel and Parkers -->
+  <section class="band-showcase" id="flannel-and-parkers">
+    <div class="container">
+      <div class="band-card-full reversed fade-in">
+        <div class="band-visual">
+          <div class="band-visual-bg visual-flannel">
+            <span class="graphic-element">🎸</span>
+            <span class="graphic-element">📼</span>
+            <span class="graphic-element">♪</span>
+            <div class="visual-text">
+              <h3>Flannel and Parkers</h3>
+              <p>90s Covers</p>
+            </div>
+          </div>
+        </div>
+        <div class="band-details">
+          <span class="section-label">90s Covers Band</span>
+          <h2>Flannel and Parkers</h2>
+          <p class="band-tagline">90s covers, played live.</p>
+          <p>Flannel and Parkers are a 90s covers band. James plays with the band, and you can watch them on their new YouTube channel.</p>
+          <p>Head to YouTube for live clips and covers.</p>
+
+          <div class="band-meta">
+            <div class="band-meta-item">
+              <span class="band-meta-label">Style</span>
+              <span class="band-meta-value">90s covers</span>
+            </div>
+            <div class="band-meta-item">
+              <span class="band-meta-label">Watch</span>
+              <span class="band-meta-value">YouTube</span>
+            </div>
+          </div>
+
+          <div class="band-actions">
+            <a href="https://www.youtube.com/@flannelandparkers" target="_blank" rel="noopener" class="btn btn-primary">
+              <span class="btn-social-icon" aria-hidden="true">Y</span>
+              Watch on YouTube
+            </a>
+            <a href="contact.html" class="btn btn-outline">Get In Touch</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Duo with Harri -->
+  <section class="band-showcase" id="harri-duo">
+    <div class="container">
+      <div class="band-card-full fade-in">
+        <div class="band-visual">
+          <div class="band-visual-bg visual-duo">
+            <span class="graphic-element">🎤</span>
+            <span class="graphic-element">🎶</span>
+            <span class="graphic-element">♪</span>
+            <div class="visual-text">
+              <h3>Duo with Harri</h3>
+              <p>Pub Duo</p>
+            </div>
+          </div>
+        </div>
+        <div class="band-details">
+          <span class="section-label">Pub Duo</span>
+          <h2>Duo with Harri</h2>
+          <p class="band-tagline">Pub gigs with Harri.</p>
+          <p>James also plays pub gigs in a duo with Harri.</p>
+
+          <div class="band-meta">
+            <div class="band-meta-item">
+              <span class="band-meta-label">Line-up</span>
+              <span class="band-meta-value">Duo with Harri</span>
+            </div>
+            <div class="band-meta-item">
+              <span class="band-meta-label">Gigs</span>
+              <span class="band-meta-value">Pub gigs</span>
+            </div>
+          </div>
+
+          <div class="band-actions">
             <a href="contact.html" class="btn btn-outline">Get In Touch</a>
           </div>
         </div>
