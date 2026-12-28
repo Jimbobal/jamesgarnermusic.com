@@ -418,8 +418,13 @@ section {
 .card-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 1rem 1.5rem;
   margin-top: 1.5rem;
+}
+
+.card-actions .btn {
+  padding: 0.75rem 1.4rem;
 }
 
 .card-actions .btn-text {
