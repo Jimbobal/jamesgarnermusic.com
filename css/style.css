@@ -415,6 +415,34 @@ section {
   font-size: 0.95rem;
 }
 
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.card-actions .btn-text {
+  font-size: 0.78rem;
+}
+
+/* --- Newsletter CTA --- */
+.newsletter-cta {
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  padding: 3rem 2.5rem;
+  text-align: center;
+}
+
+.newsletter-cta h2 {
+  margin-bottom: 0.75rem;
+}
+
+.newsletter-cta p {
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
 /* --- Highlights / Services Section --- */
 .highlights {
   background: var(--bg-secondary);
@@ -981,10 +1009,11 @@ section {
 
 .footer-links {
   display: flex;
-  gap: 1.5rem 2rem;
+  gap: 0.85rem 1.35rem;
   list-style: none;
   flex-wrap: wrap;
   justify-content: flex-end;
+  max-width: 46rem;
 }
 
 .footer-links a {
